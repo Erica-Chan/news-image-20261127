@@ -1,0 +1,352 @@
+{
+ "also": [
+  {
+   "region": "Ukraine & Russia",
+   "text": "Ukraine hits 3 Russian refineries, 2 airbases."
+  },
+  {
+   "region": "Ukraine & Russia",
+   "text": "Nine children return from Russia with Trump's help."
+  },
+  {
+   "region": "Ukraine & Russia",
+   "text": "Kyiv, Moscow prepare the war's largest prisoner swap."
+  },
+  {
+   "region": "Middle East",
+   "text": "Türkiye ratifies Mecca pact; talks open in Islamabad."
+  },
+  {
+   "region": "North America",
+   "text": "Trump softens wording of joint NATO statement."
+  },
+  {
+   "region": "North America",
+   "text": "Trump rejects Netanyahu push for Iran strikes."
+  },
+  {
+   "region": "North America",
+   "text": "US growth revised up to 4.3%; Trump wants a probe."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Taiwan votes Saturday after China influence warning."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Taiwan lifts 2026 growth forecast to 13.28%."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "India: US deal close; Vietnam: essentially done."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Philippine VP Duterte rules out resigning."
+  },
+  {
+   "region": "Europe",
+   "text": "Serbia sets presidential election for 27 December."
+  },
+  {
+   "region": "Africa",
+   "text": "Burundi bars opposition leader Rwasa from race."
+  },
+  {
+   "region": "Africa",
+   "text": "Nigeria strikes 1.6m names from its voter register."
+  },
+  {
+   "region": "Latin America",
+   "text": "Venezuela moves to repeal opposition-barring law."
+  },
+  {
+   "region": "Latin America",
+   "text": "Mexico challenges a new American security initiative."
+  },
+  {
+   "region": "Europe",
+   "text": "UK net migration falls to 77,000, a 30-year low."
+  },
+  {
+   "region": "Europe",
+   "text": "UK tells 100,000 reservists to prepare for combat."
+  },
+  {
+   "region": "Europe",
+   "text": "London's 24-hour Tube strike begins."
+  },
+  {
+   "region": "Europe",
+   "text": "Bundestag passes budget; sabotage in Europe +16%."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Seoul sends six North Koreans home by boat."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Kim vows more nuclear weapons, spurns Trump."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Myanmar says it will defy the UN court's genocide order."
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Indonesia mine flood toll rises to 13."
+  },
+  {
+   "region": "Africa",
+   "text": "Maternal deaths fall steeply in Sierra Leone."
+  },
+  {
+   "region": "North America",
+   "text": "Black Friday: Nasdaq +2.3%; online sales $8.8bn."
+  },
+  {
+   "region": "North America",
+   "text": "Nvidia pauses SE Asia shipments; chips rebound."
+  }
+ ],
+ "date": "Friday 27 November 2026",
+ "datecheck": "DATE CHECK — Friday 27 November 2026 · verified: 27 Nov 2026 was a Friday",
+ "leads": [
+  {
+   "deck": "Two-night barrage: 155 drones, 110 downed; missiles hit a shopping centre, 7 hurt.",
+   "headline": "MISSILES OVER KYIV",
+   "id": "kyiv",
+   "kicker": "KYIV · OVERNIGHT",
+   "region": "Ukraine & Russia",
+   "scene": "kyiv"
+  },
+  {
+   "deck": "Iran says two tankers hit by naval mines off Oman; Brent nears $98.",
+   "headline": "MINES IN HORMUZ",
+   "id": "hormuz",
+   "kicker": "STRAIT OF HORMUZ",
+   "region": "Middle East",
+   "scene": "hormuz"
+  },
+  {
+   "deck": "After 12+ hours, leaders leave the budget and €45bn Ukraine loan undecided.",
+   "headline": "EU STALLS ON €45BN",
+   "id": "eu",
+   "kicker": "BRUSSELS · EU SUMMIT",
+   "region": "Europe",
+   "scene": "eu"
+  }
+ ],
+ "mids": [
+  {
+   "deck": "Houthi missile hits Aramco's Jazan refinery; one worker killed.",
+   "headline": "REFINERY HIT IN JAZAN",
+   "id": "jazan",
+   "region": "Middle East",
+   "scene": "refinery"
+  },
+  {
+   "deck": "Israeli strikes kill 10, incl. Hamas official Khaled Abu Nada.",
+   "headline": "GAZA: 10 KILLED",
+   "id": "gaza",
+   "region": "Middle East",
+   "scene": "gaza"
+  },
+  {
+   "deck": "Two Italians die in an Iranian drone attack; Kuwait summons envoy.",
+   "headline": "2 KILLED IN KUWAIT",
+   "id": "kuwait",
+   "region": "Middle East",
+   "scene": "kuwait"
+  },
+  {
+   "deck": "Coalition 65 of 130 seats, one short; Opportunity Party decides.",
+   "headline": "NEW ZEALAND HUNG",
+   "id": "nz",
+   "region": "Oceania",
+   "scene": "nz"
+  },
+  {
+   "deck": "Congo: 12,021 cases, 5,904 deaths; responders driven out.",
+   "headline": "EBOLA PASSES 12,000",
+   "id": "ebola",
+   "region": "Africa",
+   "scene": "ebola"
+  },
+  {
+   "deck": "Fuel tanker crash and inferno on a Giza highway kills 31.",
+   "headline": "31 DIE IN CAIRO FIRE",
+   "id": "cairo",
+   "region": "Africa",
+   "scene": "cairo"
+  },
+  {
+   "deck": "Collapse toll rises to seven; 14 still missing in the rubble.",
+   "headline": "7 DEAD IN COLLAPSE",
+   "id": "karachi",
+   "region": "South Asia",
+   "scene": "karachi"
+  },
+  {
+   "deck": "Thanksgiving storms knock out power across the United States.",
+   "headline": "STORMS CUT POWER",
+   "id": "storm",
+   "region": "North America",
+   "scene": "storm"
+  },
+  {
+   "deck": "Hackers break into Cloud One, the USAF's cloud service.",
+   "headline": "USAF CLOUD HACKED",
+   "id": "usaf",
+   "region": "North America",
+   "scene": "usaf"
+  },
+  {
+   "deck": "Campaign ends, right ahead; Sánchez makes final appeal.",
+   "headline": "SPAIN VOTES SUNDAY",
+   "id": "spain",
+   "region": "Europe",
+   "scene": "spain"
+  }
+ ],
+ "numbers": [
+  [
+   "BRENT CRUDE · +2%",
+   "~$98"
+  ],
+  [
+   "GOLD · OFF 15-MO LOW",
+   "~$3,600"
+  ],
+  [
+   "S&P 500 · +1.6%",
+   "7,298"
+  ],
+  [
+   "NASDAQ · +2.3%",
+   "24,130"
+  ],
+  [
+   "DRONES · 110 DOWNED",
+   "155"
+  ]
+ ],
+ "pins": [
+  {
+   "label": "Kyiv",
+   "n": 1,
+   "x": 0.545,
+   "y": 0.3,
+   "lx": -30,
+   "ly": 12
+  },
+  {
+   "label": "Brussels",
+   "n": 2,
+   "x": 0.485,
+   "y": 0.3,
+   "lx": 11,
+   "ly": -16
+  },
+  {
+   "label": "Hormuz",
+   "n": 3,
+   "x": 0.64,
+   "y": 0.52,
+   "lx": 11,
+   "ly": -14
+  },
+  {
+   "label": "Gaza",
+   "n": 4,
+   "x": 0.585,
+   "y": 0.44,
+   "lx": 11,
+   "ly": 10
+  },
+  {
+   "label": "Washington",
+   "n": 5,
+   "x": 0.245,
+   "y": 0.42,
+   "lx": 11,
+   "ly": -6
+  },
+  {
+   "label": "Caracas",
+   "n": 6,
+   "x": 0.285,
+   "y": 0.66,
+   "lx": 11,
+   "ly": 8
+  },
+  {
+   "label": "Cairo",
+   "n": 7,
+   "x": 0.545,
+   "y": 0.52,
+   "lx": -30,
+   "ly": 10
+  },
+  {
+   "label": "Karachi",
+   "n": 8,
+   "x": 0.7,
+   "y": 0.52,
+   "lx": 11,
+   "ly": -14
+  },
+  {
+   "label": "Wellington",
+   "n": 9,
+   "x": 0.935,
+   "y": 0.82,
+   "lx": -82,
+   "ly": 0
+  }
+ ],
+ "regions": [
+  "Europe",
+  "Ukraine & Russia",
+  "Middle East",
+  "North America",
+  "Latin America",
+  "Africa",
+  "Asia-Pacific",
+  "South Asia",
+  "Oceania"
+ ],
+ "sources": "Sources: Reuters · AP · Kyiv Post · h.ua · OSINT reports · market data — as reported 27 Nov 2026 (UTC)",
+ "subhead": "EU stalls on €45bn for Kyiv · tankers mined off Oman · missiles over Kyiv — the world in one page",
+ "timeline": [
+  [
+   "02:00",
+   "155 drones"
+  ],
+  [
+   "06:00",
+   "EU deadlock"
+  ],
+  [
+   "09:00",
+   "NZ hung"
+  ],
+  [
+   "12:00",
+   "Jazan · Gaza"
+  ],
+  [
+   "15:00",
+   "Kuwait summons"
+  ],
+  [
+   "18:00",
+   "Wall St closes"
+  ],
+  [
+   "21:00",
+   "Brent ~$98"
+  ]
+ ],
+ "title": "THE WORLD IN ONE DAY"
+}
